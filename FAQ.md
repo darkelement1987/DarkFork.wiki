@@ -1,7 +1,5 @@
-## Frequently Asked Questions:
+# Frequently Asked Questions
 
-# H1
+## Help! I don't see the 'Tiny Rats/Magikarps'-nofication options
 
-## H2
-
-### H3
+### H3 Add `-mpm` to your command-line parameters or `medalpokemon` to your config.ini
