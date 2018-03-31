@@ -1,2 +1,3 @@
 ### Links:
-* [Documentation](http://darkfork.readthedocs.io)
+* [RocketMap Documentation](http://darkfork.readthedocs.io)
+* [PGPool / PGScout Documentation](http://jcrm-alt.readthedocs.io)
